@@ -46,7 +46,7 @@ From [Ethernet Library for Arduino](https://github.com/arduino-libraries/Etherne
 
 TortoiseGit revision graph
 
-![](Jpg\WIZnetEthernet-RevisionGraph-TortoiseGit-20190412.jpg)
+![](https://github.com/Wiznet/Ethernet/wiki/Jpg/WIZnetEthernet-RevisionGraph-TortoiseGit-20190412.jpg)
 
 ## WIZnet Arduino Ethernet
 
