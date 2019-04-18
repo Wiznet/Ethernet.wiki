@@ -54,7 +54,7 @@ If defined NO_BAROMETRIC, temperature and pressure value will has increased by 1
 
 ## Internet Browser
 
-Run Internet Browser like [Chrome](https://sourceforge.net/projects/scriptcommunicator/).
+Run Internet Browser like Chrome.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/BarometricPressureWebServer/5-InternetBrowser.JPG)
 

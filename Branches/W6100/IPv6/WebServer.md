@@ -22,7 +22,7 @@ Open serial monitor and you'll be able to see the your network information.
 
 ## Internet Browser
 
-Run Internet Browser like [Chrome](https://sourceforge.net/projects/scriptcommunicator/).
+Run Internet Browser like Chrome.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/WebServer/4-InternetBrowser.JPG)
 
