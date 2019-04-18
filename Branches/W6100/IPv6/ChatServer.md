@@ -82,4 +82,4 @@ The ChatServer will return your message including string "Hello, client!".
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/ChatServer/9-Serial%20Monitor.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)

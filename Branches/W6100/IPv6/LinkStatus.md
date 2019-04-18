@@ -18,5 +18,5 @@ Open serial monitor and you'll be able to see the your network link status.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/LinkStatus/3-Serial%20Monitor.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)
 

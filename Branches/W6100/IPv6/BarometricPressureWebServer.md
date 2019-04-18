@@ -66,4 +66,4 @@ The BarometricPressureWebServer will has sent temperature and pressure value.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/BarometricPressureWebServer/6-InternetBrowser-Connect.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)

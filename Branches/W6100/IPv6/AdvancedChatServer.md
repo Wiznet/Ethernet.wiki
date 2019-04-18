@@ -76,4 +76,4 @@ The AdvancedChatServer will has sent your connection number.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/AdvancedChatServer/8-Serial%20Monitor.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)

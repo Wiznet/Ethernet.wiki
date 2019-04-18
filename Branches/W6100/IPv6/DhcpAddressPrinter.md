@@ -30,5 +30,5 @@ Open serial monitor and you'll be able to see the your network information.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/DhcpAddressPrinter/5-Serial%20Monitor-DHCP-SF.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)
 

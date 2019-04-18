@@ -22,5 +22,5 @@ And the UTC time printed every 11 seconds.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/UdpNtpClient/3-Serial%20Monitor.JPG)
 
-[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md)
+[Back to IPv6 Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6)
 
