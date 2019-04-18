@@ -38,7 +38,7 @@ From [Ethernet Library for Arduino](https://github.com/arduino-libraries/Etherne
 
     For W6100 IPv6 support.
 
-    [IPv6 Branch Page](https://github.com/Wiznet/Ethernet/wiki/W6100%20IPv6.md).
+    [IPv6 Branch Page](https://github.com/Wiznet/Ethernet/wiki/W6100-IPv6).
 
 * [MKR_VIDOR-4000](https://github.com/Wiznet/Ethernet/tree/MKR_VIDOR-4000)
 
