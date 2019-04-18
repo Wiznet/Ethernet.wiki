@@ -1,6 +1,6 @@
 # [IPv6] AdvancedChatServer
 
-[Original tutorial AdvanedChatServer on Arduino Homepage](https://www.arduino.cc/en/Tutorial/AdvancedChatServer).
+[Original tutorial AdvancedChatServer on Arduino Homepage](https://www.arduino.cc/en/Tutorial/AdvancedChatServer).
 
 ## Open Arduino IDE
 
@@ -58,7 +58,7 @@ Run TCP Client like [ScriptCommunicator](https://sourceforge.net/projects/script
 
 ## ScriptCommunicator - Setting
 
-The AdvancedChatServer is tcp application.
+The AdvancedChatServer is TCP application.
 
 Set AdvancedChatServer's LLA or GUA as destination address and port as destination port.
 
@@ -68,7 +68,7 @@ Set AdvancedChatServer's LLA or GUA as destination address and port as destinati
 
 Connect to AdvancedChatServer.
 
-The AdvancedChatServer will have sent your connection number.
+The AdvancedChatServer will has sent your connection number.
 
 ![](https://github.com/Wiznet/Ethernet/wiki/Jpg/IPv6/AdvancedChatServer/7-ScriptCommunicator-Connect.JPG)
 
