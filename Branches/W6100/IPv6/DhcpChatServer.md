@@ -28,7 +28,7 @@ Run TCP Client like [ScriptCommunicator](https://sourceforge.net/projects/script
 
 ## ScriptCommunicator - Setting
 
-The DhcpChatServer is tcp application.
+The DhcpChatServer is TCP application.
 
 Set DhcpChatServer's LLA or GUA as destination address and port as destination port.
 
