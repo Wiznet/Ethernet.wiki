@@ -22,7 +22,7 @@ From [Ethernet Library for Arduino](https://github.com/arduino-libraries/Etherne
 
         ![W5100S MKR-Ethernet Shield](https://wizwiki.net/wiki/lib/exe/fetch.php?w=300&tok=b02828&media=osh:w5100s_ethernet_shield:start:w5100s_mkr-ethernet_shield1.png)
 
-* [W6100](https://github.com/Wiznet/Ethernet/tree/W6100)
+* [W6100](https://github.com/Wiznet/Ethernet/tree/W6100) - supports W6100 chipset, only IPv4 Ethernet driver
 
     For WIZnet [iEthernet W6100](https://wizwiki.net/wiki/doku.php?id=products:w6100:start), [W6100 (MKR-)Ethernet Shield](https://wizwiki.net/wiki/doku.php?id=osh:w6100_ethernet_shield:start) support.
 
