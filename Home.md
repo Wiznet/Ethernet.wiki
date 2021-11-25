@@ -1,5 +1,7 @@
 Welcome to the WIZnet Ethernet wiki!
 
+[How to use WIZnet Ethernet(Arduino Ethernet Library for W5100S, W6100)](https://github.com/Wiznet/Ethernet/wiki/Howtouse)
+
 # WIZnet Ethernet Library for Arduino
 
 From [Ethernet Library for Arduino](https://github.com/arduino-libraries/Ethernet) [@4f4ac17](https://github.com/arduino-libraries/Ethernet/commit/4f4ac17f296f5ffbe869730db88265ddc3e4fc15)
