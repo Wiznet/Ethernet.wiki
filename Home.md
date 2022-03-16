@@ -14,27 +14,27 @@ From [Ethernet Library for Arduino](https://github.com/arduino-libraries/Etherne
 
 * [W5100S](https://github.com/Wiznet/Ethernet/tree/W5100S)
 
-    For WIZnet [iEthernet W5100S](https://wizwiki.net/wiki/doku.php?id=products:w5100s:start), [W5100S (MKR-)Ethernet Shield](https://wizwiki.net/wiki/doku.php?id=osh:w5100s_ethernet_shield:start) support.
+    For WIZnet [iEthernet W5100S](https://docs.wiznet.io/Product/iEthernet/W5100S/overview), [W5100S (MKR-)Ethernet Shield](https://docs.wiznet.io/Product/Open-Source-Hardware/w5100s_mkr_ethernet_shield) support.
 
     * W5100S Ethernet Shield
 
-        ![W5100S Ethernet Shield](https://wizwiki.net/wiki/lib/exe/fetch.php?w=300&tok=f8fadd&media=osh:w5100s_ethernet_shield:start:w5100s_ethernet_shield1.png)
+        ![W5100S Ethernet Shield](https://docs.wiznet.io/assets/images/w5100s_ethernet_shield1-cbe9613f8321ce40886355abedf64b69.png)
 
     * W5100S MKR-Ethernet Shield
 
-        ![W5100S MKR-Ethernet Shield](https://wizwiki.net/wiki/lib/exe/fetch.php?w=300&tok=b02828&media=osh:w5100s_ethernet_shield:start:w5100s_mkr-ethernet_shield1.png)
+        ![W5100S MKR-Ethernet Shield](https://docs.wiznet.io/assets/images/w5100s_mkr-ethernet_shield1-a7ffc4c24f2678f7ce0024eb1536348c.png)
 
 * [W6100](https://github.com/Wiznet/Ethernet/tree/W6100) - supports W6100 chipset, both IPv4 and IPv6 separately.
 
-    For WIZnet [iEthernet W6100](https://wizwiki.net/wiki/doku.php?id=products:w6100:start), [W6100 (MKR-)Ethernet Shield](https://wizwiki.net/wiki/doku.php?id=osh:w6100_ethernet_shield:start) support.
+    For WIZnet [iEthernet W6100](https://docs.wiznet.io/Product/iEthernet/W6100/overview), [W6100 (MKR-)Ethernet Shield](https://docs.wiznet.io/Product/Open-Source-Hardware/w6100_mkr_ethernet_shield) support.
 
     * W6100 Ethernet Shield
 
-        ![W6100 Ethernet Shield](https://wizwiki.net/wiki/lib/exe/fetch.php?w=300&tok=9a578d&media=osh:w6100_ethernet_shield:w6100_ethernet_sheild_1.png)
+        ![W6100 Ethernet Shield](https://docs.wiznet.io/assets/images/w6100_ethernet_sheild-1f11e290c5fc7d5b42e4b7c6f168a36b.png)
 
     * W6100 MKR-Ethernet Shield
 
-        ![W6100 MKR-Ethernet Shield](https://wizwiki.net/wiki/lib/exe/fetch.php?w=300&tok=f94b2a&media=osh:w6100_ethernet_shield:w6100_mkr_ethernet_sheild_1.png)
+        ![W6100 MKR-Ethernet Shield](https://docs.wiznet.io/assets/images/w6100_mkr_ethernet_sheild_1-f94b43501a8610b2ef872d3642e01468.png)
 
 * [IPv4](https://github.com/Wiznet/Ethernet/tree/IPv4)
 
